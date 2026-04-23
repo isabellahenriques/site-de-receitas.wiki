@@ -11,10 +11,6 @@
 - Login e logout
 - Exclusão de conta
 
-**Fora do escopo:**
-- Login social (Google, Facebook)
-- Recuperação de senha (fase futura)
-
 **User Stories relacionadas:** US-01, US-02, US-03, US-04
 
 ---
@@ -29,10 +25,6 @@
 - Exclusão de receita
 - Controle de visibilidade (pública ou privada)
 
-**Fora do escopo:**
-- Upload de vídeo
-- Receitas em múltiplos idiomas
-
 **User Stories relacionadas:** US-05, US-06, US-07, US-08
 
 ---
@@ -45,9 +37,5 @@
 - Busca por nome de receita
 - Listagem de receitas públicas
 - Visualização de receita pública de outro usuário
-
-**Fora do escopo:**
-- Filtro por ingredientes (fase futura)
-- Recomendações personalizadas (fase futura)
 
 **User Stories relacionadas:** US-09, US-10, US-11
