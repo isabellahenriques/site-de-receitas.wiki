@@ -8,10 +8,8 @@
 
 ### US-01: Cadastro de usuário
 
-**Como** visitante do site,
-
-**Quero** criar uma conta com nome, e-mail e senha,
-
+**Como** visitante do site,..
+**Quero** criar uma conta com nome, e-mail e senha,..
 **Para que** eu possa acessar as funcionalidades da plataforma.
 
 #### Front-end
