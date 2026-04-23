@@ -9,7 +9,9 @@
 ### US-01: Cadastro de usuário
 
 **Como** visitante do site,
+
 **Quero** criar uma conta com nome, e-mail e senha,
+
 **Para que** eu possa acessar as funcionalidades da plataforma.
 
 #### Front-end
@@ -40,7 +42,9 @@
 ### US-02: Login de usuário
 
 **Como** usuário cadastrado,
+
 **Quero** fazer login com meu e-mail e senha,
+
 **Para que** eu possa acessar minha conta e minhas receitas.
 
 #### Front-end
@@ -70,7 +74,9 @@
 ### US-03: Logout de usuário
 
 **Como** usuário logado,
+
 **Quero** sair da minha conta,
+
 **Para que** minha sessão seja encerrada com segurança.
 
 #### Front-end
@@ -96,7 +102,9 @@
 ### US-04: Exclusão de conta
 
 **Como** usuário cadastrado,
+
 **Quero** excluir minha conta permanentemente,
+
 **Para que** meus dados sejam removidos da plataforma.
 
 #### Front-end
@@ -129,7 +137,9 @@
 ### US-05: Cadastro de receita
 
 **Como** usuário logado,
+
 **Quero** cadastrar uma nova receita com título, ingredientes, modo de preparo e visibilidade,
+
 **Para que** eu possa guardar e compartilhar minhas receitas na plataforma.
 
 #### Front-end
@@ -159,7 +169,9 @@
 ### US-06: Edição de receita
 
 **Como** usuário logado,
+
 **Quero** editar uma receita que eu cadastrei,
+
 **Para que** eu possa corrigir ou atualizar as informações.
 
 #### Front-end
@@ -187,7 +199,9 @@
 ### US-07: Exclusão de receita
 
 **Como** usuário logado,
+
 **Quero** excluir uma receita que eu cadastrei,
+
 **Para que** ela não fique mais disponível na plataforma.
 
 #### Front-end
@@ -214,7 +228,9 @@
 ### US-08: Controle de visibilidade da receita
 
 **Como** usuário logado,
+
 **Quero** definir se minha receita é pública ou privada,
+
 **Para que** eu controle quem pode visualizá-la.
 
 #### Front-end
@@ -244,7 +260,9 @@
 ### US-09: Listagem de receitas públicas
 
 **Como** usuário (logado ou visitante),
+
 **Quero** ver uma listagem de receitas públicas cadastradas na plataforma,
+
 **Para que** eu possa descobrir receitas de outros usuários.
 
 #### Front-end
@@ -270,7 +288,9 @@
 ### US-10: Busca de receitas por nome
 
 **Como** usuário (logado ou visitante),
+
 **Quero** buscar receitas públicas pelo nome,
+
 **Para que** eu encontre receitas específicas rapidamente.
 
 #### Front-end
@@ -298,7 +318,9 @@
 ### US-11: Visualização de receita pública
 
 **Como** usuário (logado ou visitante),
+
 **Quero** visualizar os detalhes de uma receita pública de outro usuário,
+
 **Para que** eu possa ver os ingredientes e o modo de preparo completo.
 
 #### Front-end
