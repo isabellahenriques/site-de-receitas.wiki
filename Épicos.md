@@ -35,7 +35,7 @@
 
 **Escopo:**
 - Busca por nome de receita
-- Listagem de receitas públicas
+- Listagem de receitas
 - Visualização de receita pública de outro usuário
 
 **User Stories relacionadas:** US-09, US-10, US-11
