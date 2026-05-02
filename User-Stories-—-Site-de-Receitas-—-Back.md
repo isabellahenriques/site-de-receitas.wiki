@@ -14,16 +14,6 @@
 
 **Para que** eu possa acessar as funcionalidades da plataforma.
 
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir formulário com os campos: nome, e-mail e senha
-- [ ] Validar campos obrigatórios antes de enviar a requisição
-- [ ] Validar formato de e-mail no campo (ex: usuario@email.com)
-- [ ] Exibir mensagem de erro caso o e-mail já esteja cadastrado
-- [ ] Exibir mensagem de erro caso a senha tenha menos de 8 caracteres
-- [ ] Após cadastro com sucesso, redirecionar para a página inicial logado
-- [ ] Exibir feedback visual de carregamento enquanto aguarda resposta da API
-
 #### Back-end / API
 **Critérios de Aceitação:**
 - [ ] Endpoint: `POST /api/users`
@@ -46,15 +36,6 @@
 **Quero** fazer login com meu e-mail e senha,
 
 **Para que** eu possa acessar minha conta e minhas receitas.
-
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir formulário com os campos: e-mail e senha
-- [ ] Validar campos obrigatórios antes de enviar a requisição
-- [ ] Exibir mensagem de erro genérica para credenciais inválidas (sem especificar qual campo)
-- [ ] Após login com sucesso, armazenar o token de autenticação (ex: localStorage ou cookie)
-- [ ] Redirecionar para a página inicial autenticada após login com sucesso
-- [ ] Exibir feedback visual de carregamento enquanto aguarda resposta da API
 
 #### Back-end / API
 **Critérios de Aceitação:**
@@ -79,13 +60,6 @@
 
 **Para que** minha sessão seja encerrada com segurança.
 
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir opção de logout visível para o usuário autenticado (ex: menu ou botão)
-- [ ] Ao clicar em logout, remover o token de autenticação do armazenamento local
-- [ ] Redirecionar para a página de login após o logout
-- [ ] Após logout, páginas autenticadas não devem ser acessíveis sem novo login
-
 #### Back-end / API
 **Critérios de Aceitação:**
 - [ ] Endpoint: `POST /api/auth/logout`
@@ -106,14 +80,6 @@
 **Quero** excluir minha conta permanentemente,
 
 **Para que** meus dados sejam removidos da plataforma.
-
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir opção de exclusão de conta nas configurações do perfil
-- [ ] Exibir modal de confirmação antes de executar a exclusão
-- [ ] Após exclusão com sucesso, redirecionar para a página inicial deslogado
-- [ ] Remover o token de autenticação do armazenamento local após exclusão
-- [ ] Exibir mensagem de feedback confirmando que a conta foi excluída
 
 #### Back-end / API
 **Critérios de Aceitação:**
@@ -142,14 +108,6 @@
 
 **Para que** eu possa guardar e compartilhar minhas receitas na plataforma.
 
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir formulário com os campos: título, ingredientes, modo de preparo e visibilidade (pública/privada)
-- [ ] O campo de visibilidade deve ser um seletor com as opções "Pública" e "Privada", padrão "Privada"
-- [ ] Validar campos obrigatórios antes de enviar a requisição
-- [ ] Após cadastro com sucesso, exibir mensagem de confirmação e redirecionar para a lista de receitas do usuário
-- [ ] O formulário só deve ser acessível para usuários logados
-
 #### Back-end / API
 **Critérios de Aceitação:**
 - [ ] Endpoint: `POST /api/recipes`
@@ -174,14 +132,6 @@
 
 **Para que** eu possa corrigir ou atualizar as informações.
 
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir botão de edição apenas nas receitas do próprio usuário
-- [ ] Pré-preencher o formulário com os dados atuais da receita ao abrir a edição
-- [ ] Todos os campos devem ser editáveis, incluindo a visibilidade
-- [ ] Validar campos obrigatórios antes de enviar a requisição
-- [ ] Após salvar com sucesso, exibir mensagem de confirmação e atualizar os dados na tela
-
 #### Back-end / API
 **Critérios de Aceitação:**
 - [ ] Endpoint: `PUT /api/recipes/:id`
@@ -204,13 +154,6 @@
 
 **Para que** ela não fique mais disponível na plataforma.
 
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir botão de exclusão apenas nas receitas do próprio usuário
-- [ ] Exibir modal de confirmação antes de executar a exclusão
-- [ ] Após exclusão com sucesso, remover a receita da listagem sem recarregar a página
-- [ ] Exibir mensagem de feedback confirmando a exclusão
-
 #### Back-end / API
 **Critérios de Aceitação:**
 - [ ] Endpoint: `DELETE /api/recipes/:id`
@@ -232,13 +175,6 @@
 **Quero** definir se minha receita é pública ou privada,
 
 **Para que** eu controle quem pode visualizá-la.
-
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Campo de visibilidade disponível no cadastro e na edição da receita
-- [ ] Receitas privadas devem aparecer apenas na área do próprio usuário com indicação visual de "Privada"
-- [ ] Receitas públicas devem aparecer nas listagens e buscas gerais
-- [ ] Usuários não autenticados não devem ter acesso a receitas privadas
 
 #### Back-end / API
 **Critérios de Aceitação:**
@@ -265,13 +201,6 @@
 
 **Para que** eu possa descobrir receitas de outros usuários.
 
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir listagem com: título da receita e nome do autor
-- [ ] A listagem deve estar acessível para usuários logados e visitantes
-- [ ] Exibir mensagem informativa caso não haja receitas públicas cadastradas
-- [ ] Cada receita deve ter um link para a página de detalhe
-
 #### Back-end / API
 **Critérios de Aceitação:**
 - [ ] Endpoint: `GET /api/recipes`
@@ -292,14 +221,6 @@
 **Quero** buscar receitas públicas pelo nome,
 
 **Para que** eu encontre receitas específicas rapidamente.
-
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir campo de busca visível na interface
-- [ ] Enviar a busca ao pressionar Enter ou clicar no botão de buscar
-- [ ] Exibir os resultados abaixo do campo de busca
-- [ ] Exibir mensagem informativa caso nenhuma receita seja encontrada
-- [ ] A busca deve funcionar para usuários logados e visitantes
 
 #### Back-end / API
 **Critérios de Aceitação:**
@@ -322,12 +243,6 @@
 **Quero** visualizar os detalhes de uma receita pública de outro usuário,
 
 **Para que** eu possa ver os ingredientes e o modo de preparo completo.
-
-#### Front-end
-**Critérios de Aceitação:**
-- [ ] Exibir página de detalhe com: título, autor, ingredientes e modo de preparo
-- [ ] Exibir mensagem de erro caso a receita não exista ou seja privada
-- [ ] A página deve ser acessível para usuários logados e visitantes (apenas receitas públicas)
 
 #### Back-end / API
 **Critérios de Aceitação:**
